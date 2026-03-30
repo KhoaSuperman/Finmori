@@ -33,7 +33,7 @@
 
 Finmori is an **open-source collection of UI design system repositories** targeting fintech and finance applications. Each repository is a **standalone, production-ready** implementation of the same design language — so you can pick the platform that fits your stack and start building immediately.
 
-The design is based on the beautiful **Finmori Figma file by [Zoey Do](https://www.figma.com/community)** — a modern, clean fintech UI kit that we've brought to life across multiple platforms.
+The design is based on the beautiful **Finmori Figma file by [Zoey Do](https://www.figma.com/@zoedo)** — a modern, clean fintech UI kit that we've brought to life across multiple platforms.
 
 <br/>
 
@@ -51,18 +51,18 @@ The design is based on the beautiful **Finmori Figma file by [Zoey Do](https://w
 
 ## Repositories
 
-### [Finmori React Native Web](https://github.com/KhoaSuperman/Finmori-ReactNativeWeb)
+### <a href="https://github.com/KhoaSuperman/Finmori-ReactNativeWeb"><img src="https://img.shields.io/badge/Finmori_React_Native_Web-0e101b?style=for-the-badge&logo=react&logoColor=61dafb" alt="Finmori React Native Web" /></a>
 
 The **cross-platform** implementation using React Native for Web. One codebase that runs on iOS, Android, and the web as a responsive landing page + interactive component showcase.
 
-| Tech | Version |
-|------|---------|
-| React Native | 0.83 |
-| Expo SDK | ~55 |
-| NativeWind | v4 |
-| TailwindCSS | 3.4 |
-| TypeScript | ~5.9 |
-| Storybook | 10 |
+<p>
+  <img src="https://img.shields.io/badge/React_Native-0.83-61dafb?style=flat-square&logo=react&logoColor=white" />
+  <img src="https://img.shields.io/badge/Expo_SDK-55-000020?style=flat-square&logo=expo&logoColor=white" />
+  <img src="https://img.shields.io/badge/NativeWind-v4-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" />
+  <img src="https://img.shields.io/badge/TailwindCSS-3.4-38BDF8?style=flat-square&logo=tailwindcss&logoColor=white" />
+  <img src="https://img.shields.io/badge/TypeScript-5.9-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/Storybook-10-FF4785?style=flat-square&logo=storybook&logoColor=white" />
+</p>
 
 **Highlights:**
 - Full landing page with live component previews
@@ -82,17 +82,17 @@ npm run storybook  # Launch Storybook at localhost:6006
 
 ---
 
-### [Finmori Android](https://github.com/KhoaSuperman/Finmori-Android)
+### <a href="https://github.com/KhoaSuperman/Finmori-Android"><img src="https://img.shields.io/badge/Finmori_Android-0e101b?style=for-the-badge&logo=android&logoColor=3DDC84" alt="Finmori Android" /></a>
 
 The **native Android** implementation using Jetpack Compose and Material Design 3. A standalone design-system showcase app with token browsers and finance-oriented UI components.
 
-| Tech | Details |
-|------|---------|
-| Jetpack Compose | Latest stable |
-| Material Design 3 | Full MD3 theming |
-| Kotlin | JDK 17 toolchain |
-| Min SDK | 28 (Android 9+) |
-| Target SDK | 36 |
+<p>
+  <img src="https://img.shields.io/badge/Jetpack_Compose-Latest-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white" />
+  <img src="https://img.shields.io/badge/Material_3-MD3-6750A4?style=flat-square&logo=materialdesign&logoColor=white" />
+  <img src="https://img.shields.io/badge/Kotlin-JDK_17-7F52FF?style=flat-square&logo=kotlin&logoColor=white" />
+  <img src="https://img.shields.io/badge/Min_SDK-28_(Android_9+)-3DDC84?style=flat-square&logo=android&logoColor=white" />
+  <img src="https://img.shields.io/badge/Target_SDK-36-3DDC84?style=flat-square&logo=android&logoColor=white" />
+</p>
 
 **Highlights:**
 - 267 color tokens imported from Figma (Light + Dark themes)
@@ -179,17 +179,25 @@ Debit Card, Payment Method Icons, Card Type Icons, Category Breakdown, Expense C
 
 <table>
   <tr>
-    <td align="center" width="33%">
-      <img src="assets/screenshots/Buttons.png" alt="Buttons" width="200" /><br/>
-      <strong>Buttons</strong>
+    <td align="center" width="20%">
+      <img src="assets/screenshots/Card.png" alt="Card" width="160" /><br/>
+      <strong>Card</strong>
     </td>
-    <td align="center" width="33%">
-      <img src="assets/screenshots/BalanceCard.png" alt="Balance Card" width="200" /><br/>
-      <strong>Balance Card</strong>
+    <td align="center" width="20%">
+      <img src="assets/screenshots/Expense Chart.jpg" alt="Expense Chart" width="160" /><br/>
+      <strong>Expense Chart</strong>
     </td>
-    <td align="center" width="33%">
-      <img src="assets/screenshots/BottomNavBar.png" alt="Bottom Navigation" width="200" /><br/>
-      <strong>Bottom Navigation</strong>
+    <td align="center" width="20%">
+      <img src="assets/screenshots/IncomeExpenseChart.jpg" alt="Income vs Expense Chart" width="160" /><br/>
+      <strong>Income vs Expense</strong>
+    </td>
+    <td align="center" width="20%">
+      <img src="assets/screenshots/SpendingChart.jpg" alt="Spending Chart" width="160" /><br/>
+      <strong>Spending Chart</strong>
+    </td>
+    <td align="center" width="20%">
+      <img src="assets/screenshots/Version=Minimize.png" alt="Goals Card Minimized" width="160" /><br/>
+      <strong>Goals Card</strong>
     </td>
   </tr>
 </table>
@@ -251,10 +259,10 @@ This project is based on the **Finmori** Figma design by **Zoey Do**, available 
 
 Pick the platform that fits your needs:
 
-| Platform | Repository | Command |
-|----------|-----------|---------|
-| **React Native + Web** | [Finmori-ReactNativeWeb](https://github.com/KhoaSuperman/Finmori-ReactNativeWeb) | `npm install && npm run web` |
-| **Android** | [Finmori-Android](https://github.com/KhoaSuperman/Finmori-Android) | `cd android && ./gradlew build` |
+| Platform | Repository | Quick Start |
+|----------|-----------|-------------|
+| **React Native + Web** | <a href="https://github.com/KhoaSuperman/Finmori-ReactNativeWeb"><img src="https://img.shields.io/badge/Finmori--ReactNativeWeb-0e101b?style=flat-square&logo=react&logoColor=61dafb" /></a> | `npm install && npm run web` |
+| **Android** | <a href="https://github.com/KhoaSuperman/Finmori-Android"><img src="https://img.shields.io/badge/Finmori--Android-0e101b?style=flat-square&logo=android&logoColor=3DDC84" /></a> | `cd android && ./gradlew build` |
 
 <br/>
 
@@ -277,7 +285,8 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for detailed guidelines.
 If Finmori helps you, please consider giving the repositories a star. It helps others discover the project and motivates continued development.
 
 <p align="center">
-  <a href="https://github.com/KhoaSuperman/Finmori-ReactNativeWeb"><strong>Star Finmori React Native Web</strong></a>&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;<a href="https://github.com/KhoaSuperman/Finmori-Android"><strong>Star Finmori Android</strong></a>
+  <a href="https://github.com/KhoaSuperman/Finmori-ReactNativeWeb"><img src="https://img.shields.io/badge/⭐_Star_React_Native_Web-2f61f3?style=for-the-badge&logo=github&logoColor=white" /></a>&nbsp;&nbsp;
+  <a href="https://github.com/KhoaSuperman/Finmori-Android"><img src="https://img.shields.io/badge/⭐_Star_Android-3DDC84?style=for-the-badge&logo=github&logoColor=white" /></a>
 </p>
 
 <br/>
@@ -293,8 +302,11 @@ See [LICENSE](LICENSE) for the full text.
 ---
 
 <p align="center">
-  <img src="assets/branding/logo-glow.png" alt="Finmori" width="32" height="32" /><br/>
+  <img src="assets/branding/finmori-logo.png" alt="Finmori" width="32" height="32" /><br/>
   <strong>Finmori</strong><br/>
   <sub>Open source design system for modern finance apps</sub><br/><br/>
-  <a href="https://github.com/KhoaSuperman/Finmori-ReactNativeWeb">React Native Web</a> · <a href="https://github.com/KhoaSuperman/Finmori-Android">Android</a> · <a href="https://github.com/KhoaSuperman/Finmori-ReactNativeWeb/issues">Report Bug</a> · <a href="https://github.com/KhoaSuperman/Finmori-ReactNativeWeb/issues">Request Feature</a>
+  <a href="https://github.com/KhoaSuperman/Finmori-ReactNativeWeb"><img src="https://img.shields.io/badge/React_Native_Web-61dafb?style=flat-square&logo=react&logoColor=white" /></a>&nbsp;
+  <a href="https://github.com/KhoaSuperman/Finmori-Android"><img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white" /></a>&nbsp;
+  <a href="https://github.com/KhoaSuperman/Finmori-ReactNativeWeb/issues"><img src="https://img.shields.io/badge/Report_Bug-FF6B6B?style=flat-square&logo=github&logoColor=white" /></a>&nbsp;
+  <a href="https://github.com/KhoaSuperman/Finmori-ReactNativeWeb/issues"><img src="https://img.shields.io/badge/Request_Feature-8b5cf6?style=flat-square&logo=github&logoColor=white" /></a>
 </p>
