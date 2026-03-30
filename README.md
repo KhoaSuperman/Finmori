@@ -5,7 +5,7 @@
 <h1 align="center">Finmori</h1>
 
 <p align="center">
-  <strong>Open-source fintech UI design system for mobile & web</strong><br/>
+  <strong>Figma file → Production apps. Open source, multi-platform, zero handoff.</strong><br/>
   Production-ready components, screen templates, and design tokens — built for React Native, Android, and the web.
 </p>
 
@@ -21,6 +21,12 @@
   <a href="https://github.com/KhoaSuperman/Finmori-ReactNativeWeb/stargazers"><img src="https://img.shields.io/github/stars/KhoaSuperman/Finmori-ReactNativeWeb?style=flat-square&color=f59e0b" alt="Stars" /></a>
 </p>
 
+<p align="center">
+  <img src="https://img.shields.io/badge/Figma-Source-ff7262?style=flat-square&logo=figma&logoColor=white" />
+  <img src="https://img.shields.io/badge/Vibe_Coded-✨-a855f7?style=flat-square" />
+  <img src="https://img.shields.io/badge/2_Platforms-1_Design-10b981?style=flat-square" />
+</p>
+
 <br/>
 
 <p align="center">
@@ -34,6 +40,8 @@
 Finmori is an **open-source collection of UI design system repositories** targeting fintech and finance applications. Each repository is a **standalone, production-ready** implementation of the same design language — so you can pick the platform that fits your stack and start building immediately.
 
 The design is based on the beautiful **Finmori Figma file by [Zoey Do](https://www.figma.com/@zoedo)** — a modern, clean fintech UI kit that we've brought to life across multiple platforms.
+
+> Built by converting the Figma design system directly to code — no mockups, no handoff, just ship.
 
 <br/>
 
@@ -213,6 +221,7 @@ Debit Card, Payment Method Icons, Card Type Icons, Category Breakdown, Expense C
 | **Production Ready** | Accessibility baked in, dark mode support, responsive design, and real-world tested patterns. |
 | **NativeWind v4** | Style with Tailwind CSS utilities in React Native. Familiar syntax with a powerful theming system. |
 | **Figma-Aligned** | Components match the original Figma source pixel-for-pixel, with automated token import pipelines. |
+| **Built Different** | Figma file → working React Native + Android. No design drift. |
 | **MIT Licensed** | Completely free and open source. Use it commercially, modify it, distribute it — no restrictions. |
 
 <br/>
@@ -263,6 +272,8 @@ Pick the platform that fits your needs:
 |----------|-----------|-------------|
 | **React Native + Web** | <a href="https://github.com/KhoaSuperman/Finmori-ReactNativeWeb"><img src="https://img.shields.io/badge/Finmori--ReactNativeWeb-0e101b?style=flat-square&logo=react&logoColor=61dafb" /></a> | `npm install && npm run web` |
 | **Android** | <a href="https://github.com/KhoaSuperman/Finmori-Android"><img src="https://img.shields.io/badge/Finmori--Android-0e101b?style=flat-square&logo=android&logoColor=3DDC84" /></a> | `cd android && ./gradlew build` |
+| **iOS (SwiftUI)** | <img src="https://img.shields.io/badge/Coming_Soon-64748b?style=flat-square&logo=apple&logoColor=white" /> | — |
+| **Flutter** | <img src="https://img.shields.io/badge/Coming_Soon-64748b?style=flat-square&logo=flutter&logoColor=white" /> | — |
 
 <br/>
 
