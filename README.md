@@ -39,7 +39,7 @@
 
 Finmori is an **open-source collection of UI design system repositories** targeting fintech and finance applications. Each repository is a **standalone, production-ready** implementation of the same design language — so you can pick the platform that fits your stack and start building immediately.
 
-The design is based on the beautiful **Finmori Figma file by [Zoey Do](https://www.figma.com/@zoedo)** — a modern, clean fintech UI kit that we've brought to life across multiple platforms.
+The design is based on the beautiful **Finmori Figma file by [Zoey Do](https://www.figma.com/community/file/1621166836274739738/free-finmori-smart-budget-expense-tracker-ui-kit)** — a modern, clean fintech UI kit that we've brought to life across multiple platforms.
 
 > Built by converting the Figma design system directly to code — no mockups, no handoff, just ship.
 
