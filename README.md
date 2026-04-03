@@ -118,6 +118,111 @@ cd Finmori-Android/android
 
 <br/>
 
+## Video Demos
+
+Watch each screen and component being built live. Every phase maps to a full app screen with its individual component walkthroughs.
+
+### 🏠 Phase 1: Home Screen
+
+[▶ Watch Screen](https://www.youtube.com/watch?v=ZsAK5t13h_I)
+
+| Component | Video |
+|---|---|
+| 💳 Card | [Watch](https://www.youtube.com/watch?v=ODhdqLoQas0) |
+| 📱 BottomNavBar | [Watch](https://www.youtube.com/watch?v=wYwLXrjTZ6c) |
+| 📄 BillingItem | [Watch](https://www.youtube.com/watch?v=hnTXU4ZC_j8) |
+| 💰 BalanceCard | [Watch](https://www.youtube.com/watch?v=NpxXw1KXGRk) |
+| 🔘 Buttons | [Watch](https://www.youtube.com/watch?v=hz-ogXuM6VY) |
+| 🕒 ActivityItem | [Watch](https://www.youtube.com/watch?v=k3hljHOdl34) |
+| 📈 Income Outcome Trend Card | [Watch](https://www.youtube.com/watch?v=AKbY-Alz3yk) |
+| 🖼️ Image Form | [Watch](https://www.youtube.com/watch?v=YqOvMm8-Vyk) |
+| 🏷️ Chip | [Watch](https://www.youtube.com/watch?v=hFP-KIkXxLI) |
+| 🎨 Card Type Icon | [Watch](https://www.youtube.com/watch?v=ViPcHHMfFpg) |
+| 💸 Payment Method Icon | [Watch](https://www.youtube.com/watch?v=DfGJ8n05zZc) |
+| ➖ Text Divider | [Watch](https://www.youtube.com/watch?v=IZcsHelrCBQ) |
+| 🎥 Media Slot | [Watch](https://www.youtube.com/watch?v=m9VyIA0BsQA) |
+| 📝 Section Title | [Watch](https://www.youtube.com/watch?v=-BDH5l9q7Uw) |
+
+### ➕ Phase 2: Add Transaction Screen
+
+[▶ Watch Screen](https://www.youtube.com/watch?v=Y_sMJK3bLSw)
+
+| Component | Video |
+|---|---|
+| 🔝 NavigationBar | [Watch](https://www.youtube.com/watch?v=2tYLfm4YffY) |
+| 📑 List Item | [Watch](https://www.youtube.com/watch?v=3U9m5LBBTVA) |
+| 📏 HomeIndicatorBar | [Watch](https://www.youtube.com/watch?v=AOzcZVmmC9Y) |
+| 📑 Tab Item | [Watch](https://www.youtube.com/watch?v=JWKGmupeWCY) |
+| ⌨️ Transaction Text Input | [Watch](https://www.youtube.com/watch?v=KMzypizwElU) |
+| 📋 Card Menu Item | [Watch](https://www.youtube.com/watch?v=XZ2io_TJorM) |
+| 📊 Tab Bar | [Watch](https://www.youtube.com/watch?v=u8gVXVDGTFQ) |
+| 💵 Amount Input | [Watch](https://www.youtube.com/watch?v=vwRA3Z8nfB4) |
+
+### 📜 Phase 3: Transaction History Screen
+
+[▶ Watch Screen](https://www.youtube.com/watch?v=vH1pxP7g3P4)
+
+| Component | Video |
+|---|---|
+| 🔍 Search Field | [Watch](https://www.youtube.com/watch?v=SwMdxdBG0zY) |
+| 🔘 Filter Chip | [Watch](https://www.youtube.com/watch?v=O2hn5q25sVE) |
+
+### 📊 Phase 4: Analytic Overview Screen
+
+[▶ Watch Screen](https://www.youtube.com/watch?v=IDe2oMmvP-o)
+
+| Component | Video |
+|---|---|
+| 📂 Income Expense Card | [Watch](https://www.youtube.com/watch?v=O9v7GjhOXhs) |
+| 📉 Income Expense Chart | [Watch](https://www.youtube.com/watch?v=myfZkGcZXHM) |
+| 💬 Tooltip | [Watch](https://www.youtube.com/watch?v=ky1jI6qtvZQ) |
+| 📊 Spending Chart | [Watch](https://www.youtube.com/watch?v=EOB1tIKgaPo) |
+
+### 🔍 Phase 5: Analytic Breakdown Screen
+
+[▶ Watch Screen](https://www.youtube.com/watch?v=rq9EjjNM2O0)
+
+| Component | Video |
+|---|---|
+| 📁 Category Icon | [Watch](https://www.youtube.com/watch?v=7OHS3WKOZ0E) |
+| 🥧 Expense Chart | [Watch](https://www.youtube.com/watch?v=ZJt4ISGFiU0) |
+| 📍 Category Breakdown Item | [Watch](https://www.youtube.com/watch?v=qXppKvbp6E0) |
+
+### 🎯 Phase 6: Goals Screen
+
+[▶ Watch Screen](https://www.youtube.com/watch?v=OfAY4OouxU8)
+
+| Component | Video |
+|---|---|
+| ⚙️ ProgressBar With Controller | [Watch](https://www.youtube.com/watch?v=K5hlYMKAEWw) |
+| 🤏 GoalsCardMinimize | [Watch](https://www.youtube.com/watch?v=NPA2jRsFI5U) |
+| 🃏 GoalsCardDefault | [Watch](https://www.youtube.com/watch?v=w8MeMSokiZc) |
+| 📜 GoalsCardDetails | [Watch](https://www.youtube.com/watch?v=WnlIVBuQnBE) |
+| 🏷️ Tag | [Watch](https://www.youtube.com/watch?v=K5hlYMKAEWw) |
+
+### 🔎 Phase 7: Goals Details Screen
+
+[▶ Watch Screen](https://www.youtube.com/watch?v=x8uONYz6h80)
+
+| Component | Video |
+|---|---|
+| 🆕 Recap Card New | [Watch](https://www.youtube.com/watch?v=OIx0DFXuDfQ) |
+
+### 👤 Phase 8: Profile & Settings Screen
+
+[▶ Watch Screen](https://www.youtube.com/watch?v=BI69C8BRwzA)
+
+| Component | Video |
+|---|---|
+| 👤 Avatar With Icon | [Watch](https://www.youtube.com/watch?v=W4VcKYnd86k) |
+| ⚙️ Setting Single | [Watch](https://www.youtube.com/watch?v=zUZ6cuyUPJU) |
+
+### 🎮 Interactive Playground
+
+Explore all components live at **[finmori-uikits.vercel.app](https://finmori-uikits.vercel.app/)**
+
+<br/>
+
 ## App Screens
 
 Real, full-screen app views ready to use in your projects. Every screen is responsive, production-tested, and follows the Finmori design language.
